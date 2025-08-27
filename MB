@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MB Family Membership</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0066cc;
+      color: white;
+      padding: 20px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .container {
+      margin: 20px;
+    }
+    button {
+      display: block;
+      width: 80%;
+      max-width: 300px;
+      margin: 15px auto;
+      padding: 15px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: #0066cc;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #004c99;
+    }
+    .content {
+      margin: 20px auto;
+      padding: 15px;
+      max-width: 500px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>MB Family Membership</header>
+
+  <div class="container">
+    <button onclick="showContent('stationery')">📒 Stationery Discount</button>
+    <button onclick="showContent('air')">🛞 Call4Air</button>
+    <button onclick="showContent('cycle')">🚲 Cycle Service</button>
+    <button onclick="showContent('membership')">🌟 Membership Info</button>
+  </div>
+
+  <div id="display" class="content">Select a service to see details.</div>
+
+  <script>
+    function showContent(type) {
+      let text = "";
+      if (type === "stationery") {
+        text = "🖊️ स्टेशनरीवर सवलत – घरपोच सेवा उपलब्ध";
+      } else if (type === "air") {
+        text = "🛞 Call4Air – टायरमध्ये हवा तुमच्या दारात";
+      } else if (type === "cycle") {
+        text = "🚲 सायकल पिकअप, दुरुस्ती आणि डिलिव्हरी (Pickup-Drop मोफत)";
+      } else if (type === "membership") {
+        text = "🌟 MB फॅमिली मेंबरशिप\nफक्त ₹500 मध्ये १२ महिन्यांची घरपोच सेवा!\n\nलाभार्थी: विद्यार्थी | महिला | ज्येष्ठ नागरिक\n\nM.B.E – Care. Safety. Trust at Your Doorstep";
+      }
+      document.getElementById("display").innerText = text;
+    }
+  </script>
+</body>
+</html>
